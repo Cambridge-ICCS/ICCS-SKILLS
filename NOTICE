@@ -10,8 +10,17 @@ Adapted from [learning-opportunities](https://github.com/DrCatHicks/learning-opp
 by [DrCatHicks](https://github.com/DrCatHicks) (C. M. Hicks), licensed under
 the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-This includes `SKILL.md`, `resources/PRINCIPLES.md`, and the vendored orient
-skill under `resources/orient/`. See the Attribution section in
-`skills/learning-opportunities/SKILL.md` and
+This includes `SKILL.md` and `resources/PRINCIPLES.md`. See the Attribution
+section in `skills/learning-opportunities/SKILL.md` for credit and a list of
+modifications made in this version.
+
+## skills/learning-opportunities/resources/orient/
+
+Adapted from [orient](https://github.com/mcmullarkey/orient) by
+[Dr. Michael Mullarkey](https://github.com/mcmullarkey), distributed via
+[DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities),
+licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+See the Attribution section in
 `skills/learning-opportunities/resources/orient/SKILL.md` for credit and a
 list of modifications made in this version.
