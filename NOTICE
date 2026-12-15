@@ -1,0 +1,17 @@
+# NOTICE
+
+This repository is licensed under the [MIT License](LICENSE), except for the
+third-party content listed below, which remains under its original license and
+is not relicensed under the MIT License.
+
+## skills/learning-opportunities/ (including everything under resources/)
+
+Adapted from [learning-opportunities](https://github.com/DrCatHicks/learning-opportunities)
+by [DrCatHicks](https://github.com/DrCatHicks) (C. M. Hicks), licensed under
+the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+This includes `SKILL.md`, `resources/PRINCIPLES.md`, and the vendored orient
+skill under `resources/orient/`. See the Attribution section in
+`skills/learning-opportunities/SKILL.md` and
+`skills/learning-opportunities/resources/orient/SKILL.md` for credit and a
+list of modifications made in this version.
