@@ -1,6 +1,6 @@
 ---
 name: orient
-description: Generates a repo-specific orientation.md for the learning-opportunities skill when the user asks for repo orientation
+description: Generates a repo-specific orientation.md for the learning-opportunities skill when the user asks for repo orientation; do not trigger automatically
 argument-hint: "[showboat]"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash, Write
@@ -289,4 +289,4 @@ Tell the user:
 
 Adapted from the [orient skill](https://github.com/mcmullarkey/orient) by [Dr. Michael Mullarkey](https://github.com/mcmullarkey), also distributed via [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities), licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Modifications in this version: frontmatter `description` shortened to repo conventions, a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), the invocation-argument syntax made tool-neutral, and the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`.
+Modifications in this version: frontmatter `description` shortened to repo conventions (keeping "do not trigger automatically", since not all tools honor `disable-model-invocation`), a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), the invocation-argument syntax made tool-neutral, and the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`.

@@ -15,8 +15,8 @@ Skills are plain-text instructions designed for AI coding assistants (OpenCode, 
 | [fortitude](skills/fortitude/SKILL.md) | Use this skill when linting Fortran source code with the Fortitude linter, including running checks, fixing warnings, and configuring rule selection. |
 | [ftorch](skills/ftorch/SKILL.md) | Use this skill when working with the FTorch library to couple PyTorch ML models to Fortran code. |
 | [green-ci](skills/green-ci/SKILL.md) | Use this skill when creating or modifying GitHub Actions workflows and when making git commits related to such workflows. |
-| [learning-opportunities](skills/learning-opportunities/SKILL.md) | Offers short interactive learning exercises during AI-assisted coding so users build real understanding of design choices rather than just shipping code (adapted from [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities), CC BY 4.0). |
-| [orient](skills/orient/SKILL.md) | Generates a repo-specific orientation.md for the learning-opportunities skill when the user asks for repo orientation (adapted from [mcmullarkey/orient](https://github.com/mcmullarkey/orient), CC BY 4.0). |
+| [learning-opportunities](skills/learning-opportunities/SKILL.md) | Use this skill when completing features, making design decisions, or when the user asks to understand code better; offers short interactive learning exercises during AI-assisted coding |
+| [orient](skills/orient/SKILL.md) | Generates a repo-specific orientation.md for the learning-opportunities skill when the user asks for repo orientation; do not trigger automatically |
 
 ## How to Use
 
