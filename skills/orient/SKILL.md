@@ -14,7 +14,7 @@ source-repo: https://github.com/mcmullarkey/orient
 
 ## Usage
 
-Type `/orient` in chat inside a repo to generate its `orientation.md`; `/orient showboat` produces a detailed linear walkthrough instead. The [learning-opportunities](../../SKILL.md) skill then uses the file for `/learning-opportunities orient`.
+Type `/orient` in chat inside a repo to generate its `orientation.md`; `/orient showboat` produces a detailed linear walkthrough instead. The [learning-opportunities](../learning-opportunities/SKILL.md) skill then uses the file for `/learning-opportunities orient`.
 
 ## Purpose
 
@@ -289,4 +289,4 @@ Tell the user:
 
 Adapted from the [orient skill](https://github.com/mcmullarkey/orient) by [Dr. Michael Mullarkey](https://github.com/mcmullarkey), also distributed via [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities), licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Modifications in this version: frontmatter `description` shortened to repo conventions, a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), and the invocation-argument syntax made tool-neutral.
+Modifications in this version: frontmatter `description` shortened to repo conventions, a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), the invocation-argument syntax made tool-neutral, and the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`.
