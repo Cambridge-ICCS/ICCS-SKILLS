@@ -1,6 +1,7 @@
 ---
 name: learning-opportunities
-description: Offers short interactive learning exercises during AI-assisted coding so users build real understanding of design choices rather than just shipping code
+description: Use this skill when completing features, making design decisions, or when the user asks to understand code better; offers short interactive learning exercises during AI-assisted coding
+argument-hint: "[orient]"
 license: CC-BY-4.0
 source-repo: https://github.com/DrCatHicks/learning-opportunities
 ---
@@ -210,7 +211,7 @@ If the file does not exist at any of these locations, stop and tell the user:
 
 > "No orientation file found. Run `/orient` in this repo first to generate one — it takes about 30 seconds."
 
-The companion [orient skill](../orient/SKILL.md) (adapted from [mcmullarkey/orient](https://github.com/mcmullarkey/orient) by Dr. Michael Mullarkey, CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the paths above.
+The companion [orient skill](../orient/SKILL.md) (adapted from [mcmullarkey/orient](https://github.com/mcmullarkey/orient) by Dr. Michael Mullarkey, CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the project-level paths above (entries 1-4); the user-level entries are also searched if you keep an orientation file there.
 
 ### Running the orientation exercise
 
@@ -224,4 +225,4 @@ After the exercise sequence, ask the user: "What's one thing about this codebase
 
 Adapted from [learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) by [DrCatHicks](https://github.com/DrCatHicks) (C. M. Hicks), licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Modifications in this version: invocation-argument handling and orientation-file search paths extended for OpenCode, Vibe, and shared `.agents` skill locations, resource links changed to relative paths within the skill directory, a Usage note added, and the companion orient skill vendored under `resources/orient/` with the orientation mode pointing at it.
+Modifications in this version: the frontmatter `description` reworded to repo conventions while keeping upstream's "use when" triggers, `$ARGUMENTS` invocation syntax replaced with tool-neutral wording, the Scope section extended to OpenCode, Vibe, and shared `.agents` sessions, resource links changed to relative paths within the skill directory, orientation-file search paths extended for OpenCode, Vibe, and `.agents` locations, the "No orientation file found" message reworded, and the upstream link to the orient plugin replaced with the companion [orient skill](../orient/SKILL.md) plus a link to [mcmullarkey/orient](https://github.com/mcmullarkey/orient).
