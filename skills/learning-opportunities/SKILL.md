@@ -196,22 +196,32 @@ If this skill is invoked with the argument `orient` (i.e., `/learning-opportunit
 
 ### Finding the orientation file
 
-Look for `resources/orientation.md` relative to the user's project or user-level skills at these locations, in order:
+Look for `orientation.md` at these locations, in order:
 
-1. `.opencode/skills/learning-opportunities/resources/orientation.md` (OpenCode project level)
-2. `.agents/skills/learning-opportunities/resources/orientation.md` (project level, shared)
-3. `.codex/skills/learning-opportunities/resources/orientation.md` (Codex project level)
-4. `.claude/skills/learning-opportunities/resources/orientation.md` (Claude Code project level)
-5. `~/.config/opencode/skills/learning-opportunities/resources/orientation.md` (OpenCode user level)
-6. `~/.vibe/skills/learning-opportunities/resources/orientation.md` (Vibe user level)
-7. `~/.codex/skills/learning-opportunities/resources/orientation.md` (Codex user level)
-8. `~/.claude/skills/learning-opportunities/resources/orientation.md` (Claude Code user level)
+1. `.opencode/learning-opportunities/orientation.md` (OpenCode)
+2. `.codex/learning-opportunities/orientation.md` (Codex)
+3. `.claude/learning-opportunities/orientation.md` (Claude Code)
+4. `.agents/learning-opportunities/orientation.md` (Vibe and other tools, shared)
+
+These are where the orient skill writes, at project level and outside the `skills/` directory, so a symlinked skill install never writes into the skills repo. If the skill is installed as a real directory (copied, not symlinked), also check the skill's own `resources/` folder:
+
+5. `.opencode/skills/learning-opportunities/resources/orientation.md`
+6. `.agents/skills/learning-opportunities/resources/orientation.md`
+7. `.codex/skills/learning-opportunities/resources/orientation.md`
+8. `.claude/skills/learning-opportunities/resources/orientation.md`
+
+Finally, the user-level skill directories, if you keep an orientation file there:
+
+9. `~/.config/opencode/skills/learning-opportunities/resources/orientation.md`
+10. `~/.vibe/skills/learning-opportunities/resources/orientation.md`
+11. `~/.codex/skills/learning-opportunities/resources/orientation.md`
+12. `~/.claude/skills/learning-opportunities/resources/orientation.md`
 
 If the file does not exist at any of these locations, stop and tell the user:
 
 > "No orientation file found. Run `/orient` in this repo first to generate one — it takes about 30 seconds."
 
-The companion [orient skill](../orient/SKILL.md) (by Dr. Michael Mullarkey, distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) under CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the project-level paths above (entries 1-4); the user-level entries are also searched if you keep an orientation file there.
+The companion [orient skill](../orient/SKILL.md) (by Dr. Michael Mullarkey, distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) under CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the project-level paths above (entries 1-4) — a real file in your project that you can commit.
 
 ### Running the orientation exercise
 
@@ -225,4 +235,4 @@ After the exercise sequence, ask the user: "What's one thing about this codebase
 
 Adapted from [learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) by [DrCatHicks](https://github.com/DrCatHicks) (C. M. Hicks), licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Modifications in this version: the frontmatter `description` reworded to repo conventions while keeping upstream's "use when" triggers, `$ARGUMENTS` invocation syntax replaced with tool-neutral wording, the Scope section extended to OpenCode, Vibe, and shared `.agents` sessions, resource links changed to relative paths within the skill directory, orientation-file search paths extended for OpenCode, Vibe, and `.agents` locations, the "No orientation file found" message reworded, and the upstream link to the orient plugin replaced with the companion [orient skill](../orient/SKILL.md) plus a link to [mcmullarkey/orient](https://github.com/mcmullarkey/orient).
+Modifications in this version: the frontmatter `description` reworded to repo conventions while keeping upstream's "use when" triggers, `$ARGUMENTS` invocation syntax replaced with tool-neutral wording, the Scope section extended to OpenCode, Vibe, and shared `.agents` sessions, resource links changed to relative paths within the skill directory, orientation-file search paths extended for OpenCode, Vibe, and `.agents` locations, the "No orientation file found" message reworded, the `orientation.md` write/search paths moved outside the skill directory so symlinked installs do not write into the skills repo, and the upstream link to the orient plugin replaced with the companion [orient skill](../orient/SKILL.md) plus a link to [mcmullarkey/orient](https://github.com/mcmullarkey/orient).

@@ -18,7 +18,7 @@ Type `/orient` in chat inside a repo to generate its `orientation.md`; `/orient 
 
 ## Purpose
 
-Generate a repo-specific `orientation.md` file inside the `learning-opportunities` skill's `resources/` directory. This file is used by that skill when invoked with the `orient` argument to run a structured learning exercise for someone new to the codebase.
+Generate a repo-specific `orientation.md` file at a project-level path outside any skill directory (see Step 1), so it stays a real, committable file in each repo even when skills are installed by symlink. The [learning-opportunities](../learning-opportunities/SKILL.md) skill uses it when invoked with the `orient` argument to run a structured learning exercise for someone new to the codebase.
 
 ---
 
@@ -29,32 +29,32 @@ Always write to the **project level**, regardless of where the `learning-opportu
 When running in Codex, write to:
 
 ```
-.codex/skills/learning-opportunities/resources/orientation.md
+.codex/learning-opportunities/orientation.md
 ```
 
 When running in Claude Code, write to:
 
 ```
-.claude/skills/learning-opportunities/resources/orientation.md
+.claude/learning-opportunities/orientation.md
 ```
 
 When running in OpenCode, write to:
 
 ```
-.opencode/skills/learning-opportunities/resources/orientation.md
+.opencode/learning-opportunities/orientation.md
 ```
 
 When running in Vibe or any other tool, write to the shared project-level path:
 
 ```
-.agents/skills/learning-opportunities/resources/orientation.md
+.agents/learning-opportunities/orientation.md
 ```
 
-All paths are relative to the current working directory, and all are searched by the learning-opportunities skill's orient mode.
+All paths are relative to the current working directory and deliberately outside the `skills/` directory, so a symlinked skill install never writes into the shared skills repo. The learning-opportunities skill searches all of these first, then falls back to the skill's own `resources/` folder and user-level paths.
 
 If the target directory does not exist, create it. If it already exists, leave it and any files inside it untouched — only write `orientation.md`.
 
-This keeps orientation files co-located with the repo they describe — they can be committed to version control, shared with teammates, and never collide across projects.
+This keeps orientation files co-located with the repo they describe — they can be committed to version control, shared with teammates, and never collide across projects, even when the skill itself is symlinked from a shared clone.
 
 ---
 
@@ -289,4 +289,4 @@ Tell the user:
 
 Adapted from the orient skill by [Dr. Michael Mullarkey](https://github.com/mcmullarkey), as distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) (originally developed at [mcmullarkey/orient](https://github.com/mcmullarkey/orient), which carries no licence file of its own).
 
-Modifications in this version: frontmatter `description` shortened to repo conventions (keeping "do not trigger automatically", since not all tools honor `disable-model-invocation`), a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), the invocation-argument syntax made tool-neutral, and the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`.
+Modifications in this version: frontmatter `description` shortened to repo conventions (keeping "do not trigger automatically", since not all tools honor `disable-model-invocation`), a Usage note added, write paths set to project-level locations outside the skill directory for OpenCode, Codex, Claude Code, and shared `.agents` (so symlinked installs never write into the skills repo), the invocation-argument syntax made tool-neutral, the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`, and the licence source credited to the DrCatHicks/learning-opportunities distribution, since mcmullarkey/orient carries no licence file.
