@@ -16,10 +16,10 @@ modifications made in this version.
 
 ## skills/orient/
 
-Adapted from [orient](https://github.com/mcmullarkey/orient) by
-[Dr. Michael Mullarkey](https://github.com/mcmullarkey), distributed via
-[DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities),
-licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Adapted from the orient skill by [Dr. Michael Mullarkey](https://github.com/mcmullarkey),
+as distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities),
+licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+(originally developed at [mcmullarkey/orient](https://github.com/mcmullarkey/orient), which carries no licence file of its own).
 
 This includes `SKILL.md` and `resources/orient-bibliography.md`. See the
 Attribution section in `skills/orient/SKILL.md` for credit and a list of
