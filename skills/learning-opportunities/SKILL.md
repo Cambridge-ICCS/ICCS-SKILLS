@@ -211,7 +211,7 @@ If the file does not exist at any of these locations, stop and tell the user:
 
 > "No orientation file found. Run `/orient` in this repo first to generate one — it takes about 30 seconds."
 
-The companion [orient skill](../orient/SKILL.md) (adapted from [mcmullarkey/orient](https://github.com/mcmullarkey/orient) by Dr. Michael Mullarkey, CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the project-level paths above (entries 1-4); the user-level entries are also searched if you keep an orientation file there.
+The companion [orient skill](../orient/SKILL.md) (by Dr. Michael Mullarkey, distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) under CC BY 4.0) generates that file. To enable `/orient`, install the `orient` skill from this repo into your tool's skill directory alongside this one. Running `/orient` in a repo explores the codebase (README, directory tree, entry points, tests, recent git history) and writes an `orientation.md` with a suggested exercise sequence at one of the project-level paths above (entries 1-4); the user-level entries are also searched if you keep an orientation file there.
 
 ### Running the orientation exercise
 

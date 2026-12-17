@@ -5,7 +5,7 @@ argument-hint: "[showboat]"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash, Write
 license: CC-BY-4.0
-source-repo: https://github.com/mcmullarkey/orient
+source-repo: https://github.com/DrCatHicks/learning-opportunities
 ---
 
 # Create Orientation
@@ -287,6 +287,6 @@ Tell the user:
 
 ## Attribution
 
-Adapted from the [orient skill](https://github.com/mcmullarkey/orient) by [Dr. Michael Mullarkey](https://github.com/mcmullarkey), also distributed via [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities), licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Adapted from the orient skill by [Dr. Michael Mullarkey](https://github.com/mcmullarkey), as distributed in [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) (originally developed at [mcmullarkey/orient](https://github.com/mcmullarkey/orient), which carries no licence file of its own).
 
 Modifications in this version: frontmatter `description` shortened to repo conventions (keeping "do not trigger automatically", since not all tools honor `disable-model-invocation`), a Usage note added, write paths extended for OpenCode (`.opencode/skills/...`) and other tools (shared `.agents/skills/...`), the invocation-argument syntax made tool-neutral, and the skill moved from `learning-opportunities/resources/orient/` to a top-level `skills/orient/`.
